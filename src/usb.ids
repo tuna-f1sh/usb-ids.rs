@@ -9,8 +9,8 @@
 #	The latest version can be obtained from
 #		http://www.linux-usb.org/usb.ids
 #
-# Version: 2024.12.04
-# Date:    2024-12-04 20:34:02
+# Version: 2026.12.24
+# Date:    2026-12-24 20:34:02
 #
 
 # Vendors, devices and interfaces. Please keep sorted.
@@ -31,6 +31,7 @@
 	7788  counterfeit flash drive
 001f  Walmart
 	0b21  AB13X Headset Adapter
+0028  beyerdynamic GmbH & Co. KG beyerdynamic PRO X
 0040  Anyware Corporation
 	073d  Mini Multimedia 2.4GHz Wireless Keyboard with Touch Pad
 0042  DMT
@@ -39,7 +40,7 @@
 0078  Microntek
 	0006  Joystick
 0079  DragonRise Inc.
-	0006  PC TWIN SHOCK Gamepad
+	0006  Generic Gaming Device
 	0011  Gamepad
 	1800  Mayflash Wii U Pro Game Controller Adapter [DirectInput]
 	181b  Venom Arcade Joystick
@@ -59,6 +60,8 @@
 	0112  Card Reader
 017c  MLK
 	145f  Trust Deskset
+019c  mek
+	0042  mek_42
 0200  TP-Link
 	0201  MA180 UMTS Modem
 0204  Chipsbank Microelectronics Co., Ltd
@@ -69,6 +72,9 @@
 0231  Sonuus Limited
 02ad  HUMAX Co., Ltd.
 	138c  PVR Mass Storage
+0300  Ajazz
+	1010  Akp153E Desktop Controller
+	1020  AKP153R Desktop Controller
 0303  Mini Automation Controller
 0324  OCZ Technology Inc
 	bc06  OCZ ATV USB 2.0 Flash Drive
@@ -95,7 +101,7 @@
 	0015  ATAPI Enclosure
 	2123  SiPix StyleCam Deluxe
 	8004  Aox 99001
-03e9  Thesys Microelectronics
+03e9  Melexis (formerly Thesys Microelectronics)
 03ea  Data Broadcasting Corp.
 03eb  Atmel Corp.
 	0902  4-Port Hub
@@ -137,7 +143,7 @@
 	2105  AVRONE!
 	2106  STK600 development board
 	2107  AVR Dragon
-	2109  STK541 ZigBee Development Board
+	2109  STK541 Zigbee Development Board
 	210a  AT86RF230 [RZUSBSTICK] transceiver
 	210d  XPLAIN evaluation kit (CDC ACM)
 	2110  AVR JTAGICE3 Debugger and Programmer
@@ -257,6 +263,8 @@
 	0423  HS-COMBO Cardreader
 	042a  LaserJet M1132 MFP
 	0441  Prime [NW280AA, G8X92AA]
+	046b  Dock G5
+	0483  Engage Go 10 Tablet
 	0504  DeskJet 885c
 	0505  ScanJet 2100c
 	0507  DVD+RW
@@ -266,6 +274,7 @@
 	0517  LaserJet 1000
 	051d  Bluetooth Interface
 	052a  LaserJet M1212nf MFP
+	0583  Engage Go 10 Tablet
 	0601  ScanJet 6300c
 	0604  DeskJet 840c
 	0605  ScanJet 2200c
@@ -275,6 +284,7 @@
 	0624  Bluetooth Dongle
 	0641  X1200 Optical Mouse
 	0653  DeskJet 3700 series
+	0683  Engage Go 10 Tablet
 	0701  ScanJet 5300c/5370c
 	0704  DeskJet 825c
 	0705  ScanJet 4400c
@@ -325,6 +335,7 @@
 	1102  PhotoSmart 240 series
 	1104  DeskJet 959c
 	1105  ScanJet 5470c/5490c
+	110c  Pocket Media Drive
 	1111  OfficeJet v60
 	1116  Jornada 568 Pocket PC
 	1117  LaserJet 1300n
@@ -839,7 +850,7 @@
 	8372  FT8U100AX Serial Port
 	8508  Selectronic SP PRO
 	87d0  Cressi Dive Computer Interface
-	8a28  Rainforest Automation ZigBee Controller
+	8a28  Rainforest Automation Zigbee Controller
 	8a98  TIAO Multi-Protocol Adapter
 	8b28  Alpermann+Velte TCI70
 	8b29  Alpermann+Velte TC60 CLS
@@ -1013,6 +1024,7 @@
 	3000  Optical dual-touch panel
 	3001  Optical Touch Screen
 	3008  Optical Touch Screen
+	4033  HD Webcam
 	a060  HD Webcam
 0409  NEC Corp.
 	0011  PC98 Series Layout Keyboard Mouse
@@ -1029,6 +1041,7 @@
 	004e  SuperScript 1400 Series
 	004f  Wireless Keyboard with One-touch start buttons
 	0050  7-port hub
+	0056  uPD720133 IDE bridge
 	0058  HighSpeed Hub
 	0059  HighSpeed Hub
 	005a  HighSpeed Hub
@@ -1486,6 +1499,7 @@
 	4095  Live! Cam Sync HD [VF0770]
 	4097  Live! Cam Chat HD [VF0700/VF0790]
 	4099  Creative VF0800 [RealSense Camera SR300]
+	40a3  Live! Cam V3 2K [VF-0900]
 	4100  Nomad Jukebox 2
 	4101  Nomad Jukebox 3
 	4102  NOMAD MuVo^2
@@ -1959,6 +1973,7 @@
 	010d  3500-4500 series
 	010f  6500 series
 	0142  X3650 (Printer, Scanner, Copier)
+	01bd  S800 Series Scanner
 	01fa  S310 series
 	020e  RICOH Aficio SP 4410SF
 	4303  Xerox WorkCentre Pro 412
@@ -1982,6 +1997,7 @@
 	9a10  34UC88-B
 	9a11  34UC88-B
 	9a39  27UP850 - WK.AEUDCSN - External Monitor 4K
+	9a57  UltraGear Monitor
 	9c01  LGE Sync
 043f  RadiSys Corp.
 0440  Eizo Nanao Corp.
@@ -2007,6 +2023,7 @@
 044d  Siemens Nixdorf AG
 044e  Alps Electric Co., Ltd
 	1104  Japanese Keyboard
+	1218  Electric Touchpad
 	2002  MD-5500 Printer
 	2014  Bluetooth Device
 	3001  UGTZ4 Bluetooth
@@ -2025,6 +2042,8 @@
 	0400  HOTAS Cougar
 	0402  HOTAS Warthog Joystick
 	0404  HOTAS Warthog Throttle
+	0422  Sol-R [R] Flightstick
+	042a  Sol-R [L] Flightstick
 	044f  GP XID
 	0f00  Steering Wheel for Xbox
 	0f03  Steering Wheel for Xbox
@@ -2071,7 +2090,7 @@
 	1446  TUSB2040/2070 Hub
 	16a2  CC Debugger
 	16a6  BM-USBD1 BlueRobin RF heart rate sensor receiver
-	16a8  CC2531 ZigBee
+	16a8  CC2531 Zigbee
 	16ae  CC2531 Dongle
 	2036  TUSB2036 Hub
 	2046  TUSB2046 Hub
@@ -2704,6 +2723,7 @@
 	003d  Raptor Gaming Keyboard Integrated Hub
 	003e  SmartTerminal ST-2xxx
 	0041  G86 6240 Keyboard
+	004b  G84-5400 Keyboard with Trackball [ML5400]
 	0076  MX-Board 3.0 G80-3850
 	0077  MX BOARD 3.0S FL NBL Keyboard
 	0079  MX BOARD 3.0S FL RGB Keyboard
@@ -2737,6 +2757,8 @@
 	0180  Strait 3.0
 	01a4  MC 2.1 Mouse
 	01a6  MX BOARD 2.0S FL RGB DE Keyboard
+	0201  Smart Board 1150
+	0202  Smart Terminal 1150
 	b090  Keyboard
 	b091  Mouse
 	c099  Stream Keyboard TKL
@@ -2851,6 +2873,7 @@
 	08dd  QuickCam for Notebooks
 	08e0  QuickCam Express
 	08e1  Labtec Webcam
+	08e4  C505e HD Webcam
 	08e5  C920 PRO HD Webcam
 	08f0  QuickCam Messenger
 	08f1  QuickCam Express
@@ -2875,6 +2898,7 @@
 	092d  QuickCam Express / Go
 	092e  QuickCam Chat
 	092f  QuickCam Express Plus
+	0945  BRIO 301 Full HD Webcam
 	0950  Pocket Camera
 	0960  ClickSmart 420
 	0970  Pocket750
@@ -2919,6 +2943,7 @@
 	0a90  Zone Receiver
 	0aaa  Logitech G PRO X Gaming Headset
 	0ac4  G535 Wireless Gaming Headset
+	0ad5  Yeti Orb microphone
 	0b02  C-UV35 [Bluetooth Mini-Receiver] (HID proxy mode)
 	8801  Video Camera
 	b014  Bluetooth Mouse M336/M337/M535
@@ -3002,6 +3027,7 @@
 	c08e  G MX518 Gaming Mouse (MU0053)
 	c092  G102/G203 LIGHTSYNC Gaming Mouse
 	c093  M500s Optical Mouse
+	c09d  G102 LIGHTSYNC Gaming Mouse
 	c101  UltraX Media Remote
 	c110  Harmony 785/880/885 Remote
 	c111  Harmony 525 Remote
@@ -3060,8 +3086,13 @@
 	c24d  G710 Gaming Keyboard
 	c24e  G500s Laser Gaming Mouse
 	c24f  G29 Driving Force Racing Wheel [PS3]
+	c251  GamePanel for Dell XPS M1730
 	c260  G29 Driving Force Racing Wheel [PS4]
 	c262  G920 Driving Force Racing Wheel
+	c266  G923 Racing Wheel [PS4]
+	c268  G HUB PRO Racing Wheel [PlayStation]
+	c26e  G923 Racing Wheel [Xbox One]
+	c272  G HUB PRO Racing Wheel [Xbox]
 	c281  WingMan Force
 	c283  WingMan Force 3D
 	c285  WingMan Strike Force 3D
@@ -3073,6 +3104,7 @@
 	c295  Momo Force Steering Wheel
 	c298  Driving Force Pro
 	c299  G25 Racing Wheel
+	c29a  Driving Force GT
 	c29b  G27 Racing Wheel
 	c29c  Speed Force Wireless Wheel for Wii
 	c2a0  Wingman Force Feedback Mouse
@@ -3110,7 +3142,10 @@
 	c335  G910 Orion Spectrum Mechanical Keyboard
 	c336  G213 Prodigy Gaming Keyboard
 	c33a  G413 Gaming Keyboard
+	c33e  G915 Mechanical Keyboard
 	c33f  G815 Mechanical Keyboard
+	c345  K835 TKL Mechanical Keyboard (Y-U0045)
+	c354  MX Creative Keypad (YU0083)
 	c401  TrackMan Marble Wheel
 	c402  Marble Mouse (2-button)
 	c403  Turbo TrackMan Marble FX
@@ -3317,6 +3352,7 @@
 	262c  SPC230NC Webcam
 	2721  PTA 317 TV Camera
 	485d  Senselock SenseIV v2.x
+	485e  KEYLOK3 Dongle
 	df55  LPCXpresso LPC-Link
 0472  Chicony Electronics Co., Ltd
 	0065  PFU-65 Keyboard [Chicony]
@@ -3359,6 +3395,7 @@
 047c  Dell Computer Corp.
 	ffff  UPS Tower 500W LV
 047d  Kensington
+	00f2  VeriMark Desktop
 	1001  Mouse*in*a*Box
 	1002  Expert Mouse Pro
 	1003  Orbit TrackBall
@@ -3558,6 +3595,7 @@
 0485  Nokia Monitors
 0486  ASUS Computers, Inc.
 	0185  EeePC T91MT HID Touch Panel
+	573c  Xreal Light Microcontroller
 0487  Stewart Connector
 0488  Cirque Corp.
 0489  Foxconn / Hon Hai
@@ -3580,6 +3618,7 @@
 	e0c8  MediaTek MT7921 Bluetooth
 	e0cd  MediaTek Bluetooth Adapter
 	e0d8  Bluetooth 5.2 Adapter [MediaTek MT7922]
+	e111  MediaTek MT7925 Bluetooth
 048a  S-MOS Systems, Inc.
 048c  Alps Electric Ireland, Ltd
 048d  Integrated Technology Express, Inc.
@@ -3663,6 +3702,7 @@
 	1033  DGX-505
 	1037  PSR-E403
 	103c  MOTIF-RACK ES
+	1045  MM6
 	1054  S90XS Keyboard/Music Synthesizer
 	160f  P-105
 	1613  Clavinova CLP535
@@ -3892,9 +3932,11 @@
 	106d  S750 Printer
 	106e  S820D
 	1070  S530D
+	1071  Sony MPR-501
 	1072  I850 Printer
 	1073  I550 Printer
 	1074  S330 Printer
+	1075  Sony MPR-505
 	1076  i70
 	1077  i950
 	107a  S830D
@@ -4053,6 +4095,7 @@
 	178a  PIXMA MG3600 Series
 	178d  PIXMA MG6853
 	180b  PIXMA MG3000 series
+	183b  PIXMA MG3110 Series
 	1856  PIXMA TS6250
 	1900  CanoScan LiDE 90
 	1901  CanoScan 8800F
@@ -4060,6 +4103,7 @@
 	1905  CanoScan LiDE 200
 	1906  CanoScan 5600F
 	1907  CanoScan LiDE 700F
+	1908  CanoScan 9000F
 	1909  CanoScan LiDE 110
 	190a  CanoScan LiDE 210
 	190d  CanoScan 9000F Mark II
@@ -4621,6 +4665,7 @@
 	0434  D610
 	0436  D810
 	043f  D5600
+	0455  Z50II
 	0f03  PD-10 Wireless Printer Adapter
 	4000  Coolscan LS 40 ED
 	4001  LS 50 ED/Coolscan V ED
@@ -4907,11 +4952,19 @@
 	0891  Stylus Office BX535WD
 	0892  Stylus Office BX935FWD
 	0893  EP-774A
+	08d1  L220/L360 Series
 	0e03  Thermal Receipt Printer [TM-T20]
+	0e31  Thermal Receipt Printer [TM-L100]
 	1114  XP-440 [Expression Home Small-in-One Printer]
 	1115  ES-0133 [Expression Home XP-342]
 	1129  ET-4750 [WorkForce ET-4750 EcoTank All-in-One]
 	1168  Workforce WF-7820/7840 Series
+	1186  ET-2820 Series [ET-2820 EcoTank All-in-One]
+	118a  ET-2810/L3250 Series [EcoTank ET-2810/L3250]
+	118b  ET-2850/L4260 Series [EcoTank ET-2850/L4260]
+	11b0  XP-4200 Series [Expression Home XP-4200]
+	11b9  ET-2830/L3550 Series [EcoTank ET-2830/L3550]
+	11c8  ET-2860/L3270 Series [EcoTank ET-2860/L3270]
 04b9  Rainbow Technologies, Inc.
 	0300  SafeNet USB SuperPro/UltraPro
 	1000  iKey 1000 Token
@@ -4996,6 +5049,9 @@
 	1303  i3 Micro Module
 	1304  i3 Module
 	1305  i3 Multi Sensing Module
+	1400  Javelin Module Recovery
+	1401  Javelin Module
+	1500  Gas sensor demo board
 04c1  U.S. Robotics (3Com)
 	0020  56K Voice Pro
 	0022  56K Voice Pro
@@ -5034,7 +5090,9 @@
 	11f3  fi-6130Z
 	125a  PalmSecure Sensor Device - MP
 	132e  fi-7160
+	1526  PalmSecure-F Pro
 	159f  ScanSnap iX1500
+	15ff  Fi-8170 Document Scanner [Ricoh fi-8170: High Performance Desktop Scanner - PFU]
 	200f  Sigma DP2 (Mass Storage)
 	2010  Sigma DP2 (PictBridge)
 	201d  SATA 3.0 6Gbit/s Adaptor [GROOVY]
@@ -5067,6 +5125,7 @@
 	300f  Atheros AR3012 Bluetooth
 	3014  Qualcomm Atheros Bluetooth
 	3015  Qualcomm Atheros QCA9377 Bluetooth
+	3802  MediaTek Bluetooth MT7921
 	7022  HP HD Webcam
 	7025  HP HD Webcam
 	7046  TOSHIBA Web Camera - HD
@@ -5233,6 +5292,8 @@
 	900a  PICkit3
 	9012  PICkit4
 	9015  ICD 4 In-Circuit Debugger
+	9018  Microchip Snap Debugger
+	9019  Snap Debugger
 	c001  PicoLCD 20x4
 	e11c  TL866CS EEPROM Programmer [MiniPRO]
 	e72e  YuanCon
@@ -5247,6 +5308,7 @@
 	f437  SBE Tech Ultrasonic Anemometer
 	f4b5  SmartScope
 	f5fe  TrueRNG
+	f8d6  Piston Medical Device
 	f8da  Hughski Ltd. ColorHug
 	f8e8  Harmony 300/350 Remote
 	f91c  SPROG IIv3
@@ -5257,6 +5319,7 @@
 	fbbb  DiscFerret Magnetic Disc Analyser (active mode)
 	fc1e  Bachrus Speedometer Interface
 	fc92  Open Bench Logic Sniffer
+	fedc  Piston Medical Device
 	ffee  Devantech USB-ISS
 	ffef  PICoPLC [APStech]
 04d9  Holtek Semiconductor, Inc.
@@ -5274,6 +5337,7 @@
 	1203  Keyboard
 	1400  PS/2 keyboard + mouse controller
 	1503  Keyboard
+	1504  Keyboard
 	1603  Keyboard
 	1605  Keyboard
 	1702  Keyboard LKS02
@@ -11274,6 +11338,7 @@
 	4500  LV-20 Digital Camera
 	6101  fx-9750gII
 	6102  fx-CP400
+	6103  fx-CG50
 	6801  PL-40R
 	6802  MIDI Keyboard
 	6803  CTK-3500 (MIDI keyboard)
@@ -13012,6 +13077,7 @@
 	5804  BCM5880 Secure Applications Processor with fingerprint swipe sensor
 	5832  BCM5880 Secure Applications Processor Smartcard reader
 	5843  BCM58200 ControlVault 3 (FingerPrint sensor + Contacted SmartCard)
+	5865  Fingerprint Reader (Dell Control Vault)
 	6300  Pirelli Remote NDIS Device
 	6410  BCM20703A1 Bluetooth 4.1 + LE
 	bd11  BCM4320 802.11bg Wireless Adapter
@@ -13443,7 +13509,9 @@
 0b0d  ProjectLab
 	0000  CenturyCD
 0b0e  GN Netcom
+	0301  Jabra EVOLVE 20
 	0305  Jabra EVOLVE Link MS
+	030c  Jabra EVOLVE 65
 	0311  Jabra EVOLVE 65
 	0312  enc060:Buttons Volume up/down/mute + phone [Jabra]
 	0343  Jabra UC VOICE 150a
@@ -13462,6 +13530,11 @@
 	2007  GN 2000 Stereo Corded Headset
 	2456  Jabra SPEAK 810
 	245e  Jabra Link 370
+	248a  Jabra Elite 85h
+	24b8  Jabra Evolve2 65
+	24bb  Jabra Evolve2 85
+	24c9  Jabra Link 380
+	24ca  Jabra Link 380
 	620c  Jabra BT620s
 	9330  Jabra GN9330 Headset
 	a346  Jabra Engage 75 Stereo
@@ -14003,27 +14076,38 @@
 	0169  Mass Storage Device
 	0171  Mass Storage Device
 	0176  Mass Storage Device
+	0177  USB 2.0 Card Reader
 	0178  Mass Storage Device
 	0179  RTL8188ETV Wireless LAN 802.11n Network Adapter
 	0184  RTS5182 Card Reader
 	0186  Card Reader
 	0301  multicard reader
+	0306  USB 3.0 Card Reader
 	0307  Card Reader
 	0316  Card Reader
 	0326  Card reader
+	0401  USB 3.0 Hub
 	0411  Hub
-	0811  Realtek 8812AU/8821AU 802.11ac WLAN Adapter [USB Wireless Dual-Band Adapter 2.4/5Ghz]
+	0811  RTL8811AU 802.11ac WLAN Adapter
 	0821  RTL8821A Bluetooth
 	1724  RTL8723AU 802.11n WLAN Adapter
 	1a2b  RTL8188GU 802.11n WLAN Adapter (Driver CDROM Mode)
+	2005  RTL8188GU 802.11n WLAN Adapter (After Modeswitch)
+	2171  BillBoard Device
+	2172  BillBoard Device
 	2831  RTL2831U DVB-T
 	2832  RTL2832U DVB-T
 	2838  RTL2838 DVB-T
+	385a  RTL8852AE-VT 802.11a/b/g/n/ac/ax Wi-Fi 6 WLAN / Bluetooth 5.2
+	4937  USB2.0 Microphone [Maono AU-PM422]
+	4b77  X Audio
+	4ef0  USB HP MIC Adapter
 	5401  RTL 8153 USB 3.0 hub with gigabit ethernet
 	5411  RTS5411 Hub
 	568c  Integrated Webcam HD
 	570c  Asus laptop camera
 	5730  HP 2.0MP High Definition Webcam
+	573c  Integrated Webcam HD
 	5751  Integrated Webcam
 	5775  HP "Truevision HD" laptop camera
 	5776  HP Truevision HD integrated webcam
@@ -14031,12 +14115,15 @@
 	57cc  HD Webcam - Realtek Semiconductor
 	57cf  HD WebCam
 	57da  Built-In Video Camera
+	5801  Integrated Webcam
+	5822  Webcam
 	58c2  Integrated Webcam HD
 	58c8  Integrated Webcam HD
 	8150  RTL8150 Fast Ethernet Adapter
 	8151  RTL8151 Adapteon Business Mobile Networks BV
 	8152  RTL8152 Fast Ethernet Adapter
 	8153  RTL8153 Gigabit Ethernet Adapter
+	8156  RTL8156 2.5GBASE-T Ethernet Adapter
 	8171  RTL8188SU 802.11n WLAN Adapter
 	8172  RTL8191SU 802.11n WLAN Adapter
 	8174  RTL8192SU 802.11n WLAN Adapter
@@ -14053,11 +14140,16 @@
 	8198  RTL8187B Wireless Adapter
 	8199  RTL8187SU 802.11g WLAN Adapter
 	8723  RTL8723A Bluetooth
+	8771  RTL8761BU Bluetooth Adapter
 	8812  RTL8812AU 802.11a/b/g/n/ac 2T2R DB WLAN Adapter
 	8813  RTL8814AU 802.11a/b/g/n/ac Wireless Adapter
 	881a  RTL8812AU-VS 802.11a/b/g/n/ac 2T2R DB WLAN Adapter
 	8821  RTL8821A Bluetooth
-	9210  RTL9210 M.2 NVME Adapter
+	9201  RTL9201 SATA bridge Adapter
+	9210  RTL9210B PCIe Gen3x2 / SATA Gen3 Bridge
+	9211  Realtek RTL9211
+	a192  RTL8192EU [Tenda U6]
+	a725  Bluetooth 5.1 dongle
 	a811  RTL8811AU 802.11a/b/g/n/ac WLAN Adapter
 	b009  Realtek Bluetooth 4.2 Adapter
 	b00a  Realtek Bluetooth 4.2 Adapter
@@ -14068,8 +14160,17 @@
 	b723  RTL8723B Bluetooth
 	b728  RTL8723B Bluetooth
 	b72a  RTL8723B Bluetooth
+	b739  Bluetooth
 	b812  RTL88x2bu [AC1200 Techkey]
+	b82c  RTL8822BU 802.11ac Wireless/Bluetooth adapter
+	b851  RTL8851BU 802.11ax WLAN and Bluetooth Adapter [BrosTrend AX900 Mini]
+	b85b  Bluetooth Radio
+	c811  RTL8811CU 802.11a/b/g/n/ac Wireless Adapter
+	c822  RTL8822CE Bluetooth
+	c82c  RTW8822CU wifi5 wireless
+	c832  Realtek 8832CU Wireless LAN WiFi 6 USB NIC [Fenvi]
 	f179  RTL8188FTV 802.11b/g/n 1T1R 2.4G WLAN Adapter
+	f192  RTL8192FU 802.11b/g/n WLAN Adapter (After Modeswitch)
 0bdb  Ericsson Business Mobile Networks BV
 	1000  BV Bluetooth Device
 	1002  Bluetooth Device 1.2
@@ -15333,6 +15434,12 @@
 0e23  Liou Yuane Enterprise Co., Ltd
 0e25  VinChip Systems, Inc.
 0e26  J-Phone East Co., Ltd
+0e2c  Materialise Motion NV
+	0012  footscan pressure plate (0.5m)
+	0013  footscan pressure plate (1.0m)
+	0018  footscan 2D interface box
+	0020  footscan pressure plate (1.5m)
+	002d  footscan heavy duty pressure plate (1.0m)
 0e2e  Brady Worldwide, Inc.
 	000b  BMP 51
 	000c  BMP 61
@@ -20925,10 +21032,13 @@
 1de6  MICRORISC s.r.o.
 1df7  SDRplay
 	2500  RSP1
-	3000  RSP1a
+	3000  RSP1A
 	3010  RSP2/RSP2pro
 	3020  RSPduo
 	3030  RSPdx
+	3040  nRSP-ST
+	3050  RSP1B
+	3060  RSPdxR2
 1e0e  Qualcomm / Option
 	f000  iCON 210 UMTS Surfstick
 1e10  Point Grey Research, Inc.
@@ -23112,6 +23222,8 @@
 357d  Sharkoon
 	7788  JMicron JMS567 ATA/ATAPI Bridge
 3636  InVibro
+3752  Arculus Holdings, LLC
+	0001  AuthentiKey
 3767  Fanatec
 	0101  Speedster 3 Forceshock Wheel
 3838  WEM
@@ -23615,6 +23727,8 @@
 73d8  Progeny Dental Equipment Specialists
 	0104  VetPro DR, Size 1
 	0105  VetPro DR, Size 2
+7447  USCutter, Inc
+	5419  MH 721-MK2 Vinyl Cutter
 7669  Venable Instruments
 	350c  Model 350c, Frequency Response Analyzer
 	5140  Model 5140, Frequency Response Analyzer
@@ -23699,6 +23813,7 @@
 	0029  AX200 Bluetooth
 	0032  AX210 Bluetooth
 	0033  AX211 Bluetooth
+	0036  BE200 Bluetooth
 	0716  Modem Flashloader
 	07da  Centrino Bluetooth Wireless Transceiver
 	07db  Atom C2000 Root Hub
@@ -23995,6 +24110,7 @@ C 08  Mass Storage
 		00  Control/Bulk/Interrupt
 		01  Control/Bulk
 		50  Bulk-Only
+		62  USB Attached SCSI
 C 09  Hub
 	00  Unused
 		00  Full speed (or root) hub
